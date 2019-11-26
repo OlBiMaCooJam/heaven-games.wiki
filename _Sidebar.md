@@ -1,5 +1,7 @@
 ### 팀 규칙
 
+- [팀 생활 규칙](https://github.com/OlBiMaCooJam/heaven-games/wiki/%ED%8C%80-%EC%83%9D%ED%99%9C%EA%B7%9C%EC%B9%99)
+
 ### 개발팁
 
 ### 기능목록
