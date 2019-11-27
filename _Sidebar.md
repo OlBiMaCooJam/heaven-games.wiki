@@ -4,6 +4,7 @@
 - [개발 규칙](https://github.com/OlBiMaCooJam/heaven-games/wiki/%EA%B0%9C%EB%B0%9C-%EA%B7%9C%EC%B9%99)
 - [기술 스택](https://github.com/OlBiMaCooJam/heaven-games/wiki/%EC%82%AC%EC%9A%A9%ED%95%A0-%EA%B8%B0%EC%88%A0-%EC%8A%A4%ED%83%9D-%EC%A0%95%EB%A6%AC)
 - [커밋 규칙](https://github.com/OlBiMaCooJam/heaven-games/wiki/%EC%BB%A4%EB%B0%8B-%EA%B7%9C%EC%B9%99)
+- [데일리 컨벤션](https://github.com/OlBiMaCooJam/heaven-games/wiki/Daily-Convention)
 
 ### 개발팁
 
