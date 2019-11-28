@@ -17,3 +17,4 @@
 ### Daily
 
 - [2019-11-27](https://github.com/OlBiMaCooJam/heaven-games/wiki/2019-11-27-%EB%8D%B0%EC%9D%BC%EB%A6%AC)
+- [2019-11-28](https://github.com/OlBiMaCooJam/heaven-games/wiki/2019-11-28-%EB%8D%B0%EC%9D%BC%EB%A6%AC)
