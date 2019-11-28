@@ -10,6 +10,7 @@
 
 ### 기능목록
 
+- [전체 기능 구현 목록](https://github.com/OlBiMaCooJam/heaven-games/wiki/%EC%A0%84%EC%B2%B4-%EA%B8%B0%EB%8A%A5-%EB%B9%84%EA%B8%B0%EB%8A%A5-%EA%B5%AC%ED%98%84-%EB%AA%A9%EB%A1%9D)
 ### 회의록
 
 - [2019-11-26](https://github.com/OlBiMaCooJam/heaven-games/wiki/2019-11-26-%ED%9A%8C%EC%9D%98%EB%A1%9D)
