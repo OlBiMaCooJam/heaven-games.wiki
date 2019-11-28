@@ -12,7 +12,7 @@
 
 - [전체 기능 구현 목록](https://github.com/OlBiMaCooJam/heaven-games/wiki/%EC%A0%84%EC%B2%B4-%EA%B8%B0%EB%8A%A5-%EB%B9%84%EA%B8%B0%EB%8A%A5-%EA%B5%AC%ED%98%84-%EB%AA%A9%EB%A1%9D)
   - [마피아 게임 기능](https://github.com/OlBiMaCooJam/heaven-games/wiki/%EB%A7%88%ED%94%BC%EC%95%84-%EA%B2%8C%EC%9E%84-%EA%B8%B0%EB%8A%A5-%EA%B5%AC%ED%98%84-%EB%AA%A9%EB%A1%9D)
-  - [노래 맞추기 게임 기능](https://github.com/OlBiMaCooJam/heaven-games/wiki/%EB%85%B8%EB%9E%98-%EB%A7%9E%EC%B6%94%EA%B8%B0-%EA%B2%8C%EC%9E%84-%EA%B5%AC%ED%98%84%EB%AA%A9%EB%A1%9D)
+  - [윷놀이 게임 기능](https://github.com/OlBiMaCooJam/heaven-games/wiki/%EC%9C%B7%EB%86%80%EC%9D%B4-%EA%B2%8C%EC%9E%84-%EA%B8%B0%EB%8A%A5-%EA%B5%AC%ED%98%84-%EB%AA%A9%EB%A1%9D)
 - [1주차 기능 구현 목록](https://github.com/OlBiMaCooJam/heaven-games/wiki/%EA%B8%B0%EB%8A%A5%EA%B5%AC%ED%98%84-%EB%AA%A9%EB%A1%9D(1%EC%A3%BC%EC%B0%A8))
 
 ### 회의록
