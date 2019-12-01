@@ -24,3 +24,7 @@
 
 - [2019-11-27](https://github.com/OlBiMaCooJam/heaven-games/wiki/2019-11-27-%EB%8D%B0%EC%9D%BC%EB%A6%AC)
 - [2019-11-28](https://github.com/OlBiMaCooJam/heaven-games/wiki/2019-11-28-%EB%8D%B0%EC%9D%BC%EB%A6%AC)
+
+### 기타 기록
+
+-[게임 결과](https://github.com/OlBiMaCooJam/heaven-games/wiki/%EA%B2%8C%EC%9E%84-%EC%8A%B9%ED%8C%A8-%EC%A1%B0%EA%B1%B4)
