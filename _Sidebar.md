@@ -29,3 +29,5 @@
 ### 기타 기록
 
 - [게임 승패 조건](https://github.com/OlBiMaCooJam/heaven-games/wiki/%EA%B2%8C%EC%9E%84-%EC%8A%B9%ED%8C%A8-%EC%A1%B0%EA%B1%B4)
+
+### 공유록
