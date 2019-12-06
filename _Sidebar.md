@@ -34,4 +34,7 @@
 
 - [게임 승패 조건](https://github.com/OlBiMaCooJam/heaven-games/wiki/%EA%B2%8C%EC%9E%84-%EC%8A%B9%ED%8C%A8-%EC%A1%B0%EA%B1%B4)
 
+### 회고록
+
+- [1-2주차 회고록](https://github.com/OlBiMaCooJam/heaven-games/wiki/1-2%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EA%B3%A0%EB%A1%9D)
 ### 공유록
