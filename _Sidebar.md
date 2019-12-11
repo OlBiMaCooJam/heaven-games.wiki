@@ -30,6 +30,7 @@
 - [2019-12-04](https://github.com/OlBiMaCooJam/heaven-games/wiki/2019-12-04-%EB%8D%B0%EC%9D%BC%EB%A6%AC)
 - [2019-12-05](https://github.com/OlBiMaCooJam/heaven-games/wiki/2019-12-05-%EB%8D%B0%EC%9D%BC%EB%A6%AC)
 - [2019-12-10](https://github.com/OlBiMaCooJam/heaven-games/wiki/2019-12-10-%EB%8D%B0%EC%9D%BC%EB%A6%AC)
+- [2019-12-11](https://github.com/OlBiMaCooJam/heaven-games/wiki/2019-12-11-%EB%8D%B0%EC%9D%BC%EB%A6%AC)
 
 ### 기타 기록
 
@@ -38,4 +39,5 @@
 ### 회고록
 
 - [1-2주차 회고록](https://github.com/OlBiMaCooJam/heaven-games/wiki/1-2%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EA%B3%A0%EB%A1%9D)
+
 ### 공유록
