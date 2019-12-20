@@ -45,5 +45,6 @@
 
 - [1-2주차 회고록](https://github.com/OlBiMaCooJam/heaven-games/wiki/1-2%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EA%B3%A0%EB%A1%9D)
 - [3주차 회고록](https://github.com/OlBiMaCooJam/heaven-games/wiki/3%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EA%B3%A0%EB%A1%9D)
+- [4주차 회고록](https://github.com/OlBiMaCooJam/heaven-games/wiki/4%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EA%B3%A0)
 
 ### 공유록
