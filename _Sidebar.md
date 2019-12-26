@@ -50,3 +50,6 @@
 - [4주차 회고록](https://github.com/OlBiMaCooJam/heaven-games/wiki/4%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EA%B3%A0)
 
 ### 공유록
+
+- [nginx + websocket 문제](https://github.com/OlBiMaCooJam/heaven-games/wiki/%EC%84%9C%EB%B2%84-%EB%B0%B0%ED%8F%AC-%ED%9B%84-websocket-%EB%AC%B8%EC%A0%9C)
+
